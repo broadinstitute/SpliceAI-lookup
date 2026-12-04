@@ -41,7 +41,7 @@ RUN python3 -m pip install --upgrade -r /requirements.txt
 # rebuild cannot silently change the scores this service returns. See the equivalent comment in
 # docker/spliceai/Dockerfile. Bump deliberately, then re-run test_api_consistency.py against
 # the dev deployment.
-ARG PANGOLIN_COMMIT=bd19be08154bf32fe125d382c22ce42d52409ce4
+ARG PANGOLIN_COMMIT=a659c736839dc4e9b23665bb212f0aa77c1eab4a
 RUN git clone https://github.com/bw2/Pangolin.git \
     && cd Pangolin \
 	&& git checkout ${PANGOLIN_COMMIT} \
